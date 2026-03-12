@@ -184,6 +184,22 @@ export default function Sidebar({ onExecute, onExportJSON, onExportOpenClaw, isE
           <li style={{ marginBottom: '4px' }}>Click lines to edit variables</li>
           <li style={{ marginBottom: '4px' }}>Select + Delete to remove</li>
         </ul>
+
+        <div style={{ marginTop: '14px', fontSize: '11px' }}>
+          <a
+            href="https://github.com/pburglin/rocketworkflow"
+            target="_blank"
+            rel="noreferrer"
+            style={{
+              color: '#69f0ae',
+              textDecoration: 'none',
+              fontWeight: 600
+            }}
+            title="Open the RocketWorkflow GitHub repository"
+          >
+            🔗 Project Repository
+          </a>
+        </div>
       </div>
     </aside>
   )

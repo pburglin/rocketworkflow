@@ -2,6 +2,10 @@
 
 A visual multi-agent workflow builder for OpenClaw. Design, validate, and export agent workflows using an intuitive drag-and-drop interface.
 
+## Screenshot
+
+![RocketWorkflow Screenshot](docs/screenshot.jpg)
+
 ## Features
 
 - **Visual Canvas** - Drag-and-drop workflow builder with React Flow
