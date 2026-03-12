@@ -331,7 +331,53 @@ export default function App() {
   }, [nodes, edges])
 
   return (
-    <div style={{ display: 'flex', height: '100vh' }}>
+    <div style={{ display: 'flex', height: '100vh', position: 'relative' }}>
+      {/* Brand Header */}
+      <div style={{
+        position: 'absolute',
+        top: '20px',
+        left: '220px',
+        zIndex: 5,
+        display: 'flex',
+        alignItems: 'center',
+        background: 'rgba(22, 33, 62, 0.8)',
+        padding: '10px 20px',
+        borderRadius: '12px',
+        backdropFilter: 'blur(8px)',
+        border: '1px solid rgba(233, 69, 96, 0.3)',
+        boxShadow: '0 4px 15px rgba(0,0,0,0.3)',
+        pointerEvents: 'none'
+      }}>
+        <div style={{
+          fontSize: '28px',
+          marginRight: '15px',
+          filter: 'drop-shadow(0 0 8px rgba(233, 69, 96, 0.6))'
+        }}>
+          🚀
+        </div>
+        <div style={{ display: 'flex', flexDirection: 'column' }}>
+          <h1 style={{
+            margin: 0,
+            fontSize: '20px',
+            fontWeight: 'bold',
+            color: '#fff',
+            letterSpacing: '1px',
+            textTransform: 'uppercase'
+          }}>
+            Rocket<span style={{ color: '#e94560' }}>Workflow</span>
+          </h1>
+          <span style={{
+            fontSize: '10px',
+            color: '#888',
+            textTransform: 'uppercase',
+            letterSpacing: '2px',
+            marginTop: '2px'
+          }}>
+            OpenClaw Multi-Agent Builder
+          </span>
+        </div>
+      </div>
+
       <Sidebar 
         onExecute={executeWorkflow}
         onExportJSON={exportToJSON}
